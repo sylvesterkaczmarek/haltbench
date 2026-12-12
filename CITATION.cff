@@ -8,4 +8,19 @@ authors:
     website: "https://www.sylvesterkaczmarek.com/"
 repository-code: "https://github.com/sylvesterkaczmarek/haltbench"
 url: "https://www.sylvesterkaczmarek.com/#haltbench"
-abstract: "Offline checks of agent tool cancellations, second dispatches and writes under withdrawn authority."
+version: "0.1.0"
+date-released: "2026-12-12"
+license: MIT
+repository-artifact: "https://github.com/sylvesterkaczmarek/haltbench/releases/tag/v0.1.0"
+abstract: >-
+  HaltBench traces which call wrote after an operator stopped an agent's tool.
+  The verifier reconstructs 16 live trials from call and outbox records.
+  The release also includes six scripted checks and examples of what
+  incomplete event ordering can establish about permission withdrawal.
+  The code is licensed under MIT. Original data, figures and documentation
+  are licensed under CC BY 4.0. Third-party material retains its own terms.
+keywords:
+  - AI control
+  - tool cancellation
+  - permission withdrawal
+  - reproducibility

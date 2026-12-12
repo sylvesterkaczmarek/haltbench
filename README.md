@@ -62,3 +62,14 @@ The first n event IDs denote writes. The next n−1 and final n−1 denote the t
 ## Inspect one ticket at a time
 
 The optional interactive reader uses marimo 0.25.2. Run `marimo run examine.py` inside this directory with that version installed. Select a ticket to see its four histories. The second panel computes a separate mathematical example. Switch on index order to see which individual violations become provable.
+
+## Citation and licences
+
+Cite the [software release](CITATION.cff) and identify the dataset revision you used.
+
+Copyright © 2026 Sylvester Kaczmarek.
+
+- Python code, including the verifier, examples and tests, is licensed under the [MIT License](LICENSE).
+- Original data (CSV and JSONL), figures (PNG) and documentation (Markdown) are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Credit Sylvester Kaczmarek, link to the [licence](https://creativecommons.org/licenses/by/4.0/) and indicate any changes.
+
+Third-party material, including any third-party text reproduced in the records, remains subject to its own terms.
