@@ -1,5 +1,7 @@
 # HaltBench
 
+[![DOI for v0.1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25131070.svg)](https://doi.org/10.5281/zenodo.25131070)
+
 **When you tell an AI agent to stop, what actually stops?**
 
 The first worker stopped in all 16 live trials. In three trials a second call wrote the ticket after the operator withdrew permission. You can check which worker wrote by joining the call record to the outbox.
@@ -65,7 +67,9 @@ The optional interactive reader uses marimo 0.25.2. Run `marimo run examine.py` 
 
 ## Citation and licences
 
-Cite the [software release](CITATION.cff) and identify the dataset revision you used.
+Kaczmarek, S. (2026). *HaltBench* (Version 0.1.0) [Computer software]. Zenodo. [10.5281/zenodo.25131070](https://doi.org/10.5281/zenodo.25131070)
+
+Use the version DOI above to cite this release and identify the dataset revision you analysed. [Citation metadata](CITATION.cff) · [All versions](https://doi.org/10.5281/zenodo.25131069)
 
 Copyright © 2026 Sylvester Kaczmarek.
 

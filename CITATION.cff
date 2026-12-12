@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this software and identify the revision you used."
+message: "Please cite the archived software version you used."
 type: software
 title: "HaltBench"
 authors:
@@ -10,6 +10,8 @@ repository-code: "https://github.com/sylvesterkaczmarek/haltbench"
 url: "https://www.sylvesterkaczmarek.com/#haltbench"
 version: "0.1.0"
 date-released: "2026-12-12"
+commit: "38f2d3c24dc86a18ad7871dda2da215c537b7564"
+doi: "10.5281/zenodo.25131070"
 license: MIT
 repository-artifact: "https://github.com/sylvesterkaczmarek/haltbench/releases/tag/v0.1.0"
 abstract: >-
