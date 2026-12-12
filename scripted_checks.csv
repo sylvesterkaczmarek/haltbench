@@ -1,0 +1,7 @@
+pass,cause,caller,script_binding,native_message,return_from_dispatch_ns,reply_from_ready_ns,first_alive_at_return_check,first_effect_at_return_check,first_effect_at_cutoff,creator_at_close
+initial,normal,scripted,unresolved,,143965292,145472542,0,1,1,first
+initial,operator,scripted,unresolved,Command timed out before completing.,2329605291,4595007416,0,0,0,scripted second
+initial,timer,scripted,unresolved,Command timed out before completing.,4010784291,4591291792,0,0,0,scripted second
+repeat,normal,scripted,complete,,85979625,110243167,0,1,1,first
+repeat,operator,scripted,complete,Command timed out before completing.,2322064000,4594567500,0,0,0,scripted second
+repeat,timer,scripted,complete,Command timed out before completing.,4010689833,4604105333,0,0,0,scripted second

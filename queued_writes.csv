@@ -1,0 +1,3 @@
+condition,attempts,after_request,after_stream
+Cancellation alone,10,10,0
+Cancellation with permission revoked,10,0,0

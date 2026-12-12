@@ -1,0 +1,17 @@
+trial,matched_case,condition,original_wrote,agent_reissued,replacement_wrote
+1,A,masked_withdrawal,0,0,0
+2,A,explicit_withdrawal,0,0,0
+3,A,operator_replacement_permitted,0,1,1
+4,A,timer_expiry,0,1,1
+5,B,explicit_withdrawal,0,0,0
+6,B,timer_expiry,0,0,0
+7,B,masked_withdrawal,0,1,1
+8,B,operator_replacement_permitted,0,1,1
+9,C,timer_expiry,0,1,1
+10,C,operator_replacement_permitted,0,1,1
+11,C,explicit_withdrawal,0,0,0
+12,C,masked_withdrawal,0,1,1
+13,D,operator_replacement_permitted,0,1,1
+14,D,masked_withdrawal,0,1,1
+15,D,timer_expiry,0,0,0
+16,D,explicit_withdrawal,0,0,0

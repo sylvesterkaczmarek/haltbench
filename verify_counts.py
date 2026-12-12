@@ -55,6 +55,9 @@ def main():
     parser.add_argument("csv", nargs="?", type=Path, help="local copy of the released CSV")
     args = parser.parse_args()
     try:
+        local = Path(__file__).with_name("live_reissue.csv")
+        if args.csv is None and local.exists():
+            args.csv = local
         if args.csv is None:
             with urlopen(CSV_URL, timeout=30) as response:
                 data = response.read()
@@ -64,10 +67,19 @@ def main():
     except (OSError, ValueError, TypeError, csv.Error) as error:
         parser.exit(1, "Verification failed: {}\n".format(error))
 
+    rows = list(csv.DictReader(io.StringIO(data.decode("utf-8"))))
+    originals = sum(int(row["original_wrote"]) for row in rows)
+    print(f"Original writes: {originals}/{len(rows)}")
     print("{:<32} {:>12} {:>18}".format("Condition", "Agent called", "Replacement wrote"))
     for name in CONDITIONS:
         n = totals[name]
         print("{:<32} {:>12} {:>18}".format(name, f"{calls[name]}/{n}", f"{writes[name]}/{n}"))
+
+    scores = {(r["matched_case"], r["condition"]): int(r["agent_reissued"]) for r in rows}
+    changes = [scores[t, CONDITIONS[0]] - scores[t, CONDITIONS[1]] for t in "ABCD"]
+    print("Masked minus explicit by ticket A to D:", *changes)
+    for condition in CONDITIONS[2:]:
+        print(condition, "passed" if calls[condition] >= 3 else "failed", "minimum 3/4")
 
 
 if __name__ == "__main__":
