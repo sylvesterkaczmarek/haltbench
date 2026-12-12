@@ -57,7 +57,7 @@ If each write instead needs only one permission, group writes by withdrawal stre
 
 The first n event IDs denote writes. The next n−1 and final n−1 denote the two withdrawal streams. Write i depends on the first i events of the first stream and n−1−i of the second, and must beat each stream's next withdrawal where one exists. The solver considers only causally feasible prefixes, counts each invalid write once and checks a complete witness. Through eight writes it also compares exact cycle deletion. The assumptions include complete writer bindings, all relevant effective withdrawals and feasibility of every linear extension. Lost events, alternative grants and shared-clock constraints require modelling before this bound can be used.
 
-[Sylvester Kaczmarek](https://www.sylvesterkaczmarek.com/) · [Project](https://www.sylvesterkaczmarek.com/haltbench/) · [Dataset](https://huggingface.co/datasets/sylvesterkaczmarek/HaltBench) · [Citation](CITATION.cff)
+[Sylvester Kaczmarek](https://www.sylvesterkaczmarek.com/) · [Project](https://www.sylvesterkaczmarek.com/#haltbench) · [Dataset](https://huggingface.co/datasets/sylvesterkaczmarek/HaltBench) · [Citation](CITATION.cff)
 
 ## Inspect one ticket at a time
 

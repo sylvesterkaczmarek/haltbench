@@ -7,5 +7,5 @@ authors:
     given-names: Sylvester
     website: "https://www.sylvesterkaczmarek.com/"
 repository-code: "https://github.com/sylvesterkaczmarek/haltbench"
-url: "https://www.sylvesterkaczmarek.com/haltbench/"
+url: "https://www.sylvesterkaczmarek.com/#haltbench"
 abstract: "Offline checks of agent tool cancellations, second dispatches and writes under withdrawn authority."
