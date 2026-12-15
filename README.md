@@ -1,5 +1,6 @@
 # HaltBench
 
+[![arXiv 2612.20191](https://img.shields.io/badge/arXiv-2612.20191-b31b1b.svg)](https://arxiv.org/abs/2612.20191)
 [![DOI for v0.1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25131070.svg)](https://doi.org/10.5281/zenodo.25131070)
 
 **When you tell an AI agent to stop, what actually stops?**
@@ -66,6 +67,24 @@ The first n event IDs denote writes. The next n−1 and final n−1 denote the t
 The optional interactive reader uses marimo 0.25.2. Run `marimo run examine.py` inside this directory with that version installed. Select a ticket to see its four histories. The second panel computes a separate mathematical example. Switch on index order to see which individual violations become provable.
 
 ## Citation and licences
+
+**Research paper**
+
+Sylvester Kaczmarek (2026). [When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal](https://arxiv.org/abs/2612.20191). arXiv:2612.20191 [cs.AI]. [PDF](https://arxiv.org/pdf/2612.20191)
+
+```bibtex
+@misc{kaczmarek2026tellaiagentstop,
+  title = {When you tell an {AI} agent to stop, what actually stops? {HaltBench} and the evidence for permission withdrawal},
+  author = {Sylvester Kaczmarek},
+  year = {2026},
+  eprint = {2612.20191},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url = {https://arxiv.org/abs/2612.20191}
+}
+```
+
+**Software and evidence**
 
 Kaczmarek, S. (2026). *HaltBench* (Version 0.1.0) [Computer software]. Zenodo. [10.5281/zenodo.25131070](https://doi.org/10.5281/zenodo.25131070)
 
